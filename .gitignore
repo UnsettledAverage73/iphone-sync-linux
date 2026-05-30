@@ -1,0 +1,6 @@
+# Ignore logs
+iphone-sync.log
+
+# Ignore local directories if they happen to be in the workspace
+iPhone/
+Pictures/
